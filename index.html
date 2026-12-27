@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Website</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css"
+    integrity="sha384-WskhaSGFgHYWDcbwN70/dfYBj47jz9qbsMId/iRN3ewGhXQFZCSftd1LZCfmhktB" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+  <!-- Navigation section -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+
+    <a class="navbar-brand" href="#home">
+      <img src="./image/profile.png" width="20" style="border-radius:50%;" alt="">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup"
+      aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+
+      <div class="navbar-nav ml-auto">
+        <a class="nav-item nav-link active" href="#home">Home</a>
+        <a class="nav-item nav-link" href="#projects">Project</a>
+        <a class="nav-item nav-link" href="#resume">Resume</a>
+        <a class="nav-item nav-link" href="#about">About</a>
+        <a class="nav-item nav-link" href="#contact">Contact</a>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero_background" id="home">
+    <div class="container hero-container">
+      <div class="row align-items-center">
+
+        <!-- Profile Image -->
+        <div class="col-12 col-md-5 order-1 order-md-2 text-center">
+          <img src="./image/profile.png" class="profile_image img-fluid" alt="Ernest Oghenegare Ufuoma" />
+        </div>
+
+        <!-- Introduction -->
+        <div class="col-12 col-md-7 order-2 order-md-1 hero-content">
+
+          <h1 class="name">
+            Ernest Oghenegare Ufuoma
+          </h1>
+
+          <p class="secondary_text">
+            ASPIRING SOFTWARE DEVELOPER &
+            COMPUTER SCIENCE STUDENT
+          </p>
+
+          <!-- Buttons -->
+          <div class="hero-buttons">
+
+            <a href="#projects" class="btn btn-primary custom-btn">
+              Explore My Work
+              <img src="./image/white-arrow-up-right(1).svg" alt="" />
+            </a>
+
+            <a href="#contact" class="btn btn-outline-primary custom-btn">
+              Contact Me
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume Section -->
+  <section id="resume" class="resume-section">
+
+    <div class="container">
+
+      <!-- Section Heading -->
+      <div class="resume-heading text-center">
+        <!-- <p class="resume-subtitle">MY BACKGROUND</p> -->
+        <h2>My Resume</h2>
+        <p class="secondary_text">
+          My academic journey, technical experience
+          and professional development.
+        </p>
+      </div>
+
+      <div class="row">
+
+        <!-- Education Card -->
+        <div class="col-md-6 mb-4">
+          <div class="resume-card h-100">
+
+            <div class="resume-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m22 10-10-5-10 5 10 5 10-5Z" />
+                <path d="M6 12v5c3.5 3 8.5 3 12 0v-5" />
+                <path d="M22 10v6" />
+              </svg>
+            </div>
+
+            <h4>Education</h4>
+
+            <h5>University of Africa, Toru-Orua</h5>
+
+            <p class="resume-muted">
+              Bachelor of Science (B.Sc.)
+              in Computer Science
+            </p>
+
+            <p>
+              <strong>Academic Level:</strong>
+              200 Level
+            </p>
+
+            <p>
+              <strong>Duration:</strong>
+              2025 – 2029
+            </p>
+
+            <span class="resume-status">
+              Currently Studying
+            </span>
+
+          </div>
+        </div>
+
+        <!-- Technical Experience Card -->
+        <div class="col-md-6 mb-4">
+          <div class="resume-card h-100">
+
+            <div class="resume-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m8 8-4 4 4 4" />
+                <path d="m16 8 4 4-4 4" />
+                <path d="m14 4-4 16" />
+              </svg>
+            </div>
+
+            <h4>Technical Experience</h4>
+
+            <h5>Personal Web Development Projects</h5>
+
+            <p class="resume-muted">
+              Practical experience building
+              responsive websites and applications.
+            </p>
+
+            <ul>
+              <li>Move It – Moving services website</li>
+              <li>TinDog – Dog matching website</li>
+              <li>SmartTerm – Student management system</li>
+            </ul>
+
+          </div>
+        </div>
+
+        <!-- Skills Card -->
+        <div class="col-md-6 mb-4">
+          <div class="resume-card h-100">
+
+            <div class="resume-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="13" rx="2" />
+                <path d="M2 21h20" />
+                <path d="M8 21l1-4" />
+                <path d="M16 21l-1-4" />
+              </svg>
+            </div>
+
+            <h4>Technical Skills</h4>
+
+            <ul>
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript (Learning)</li>
+              <li>Python</li>
+              <li>Flask</li>
+              <li>Git and GitHub</li>
+              <li>Bootstrap</li>
+            </ul>
+
+          </div>
+        </div>
+
+        <!--Learning & Development  Card -->
+        <div class="col-md-6 mb-4">
+          <div class="resume-card h-100">
+
+            <div class="resume-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 7v14" />
+                <path d="M3 18V5a2 2 0 0 1 2-2h2a5 5 0 0 1 5 5 5 5 0 0 1 5-5h2a2 2 0 0 1 2 2v13" />
+                <path d="M3 18h4a5 5 0 0 1 5 3 5 5 0 0 1 5-3h4" />
+              </svg>
+            </div>
+
+            <h4>Learning & Development</h4>
+
+            <p class="resume-muted">
+              Continuously developing my knowledge
+              and practical skills in computer science
+              and software development.
+            </p>
+
+            <ul>
+              <li>Web Development</li>
+              <li>Python Programming</li>
+              <li>Software Development</li>
+              <li>Problem Solving</li>
+            </ul>
+
+          </div>
+        </div>
+
+        <!-- Full Resume Button -->
+        <div class="container text-center mt-3">
+
+          <a href="https://ernest383.github.io/My-Resume/" class="btn btn-primary btn-lg custom-btn">
+
+            View Full Resume
+
+          </a>
+
+        </div>
+
+      </div>
+
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects-section">
+    <div class="container">
+
+      <h2 class="section-title mt-3">Featured Projects</h2>
+
+      <div class="row">
+
+        <!-- Move It -->
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+          <div class="card project-card h-100">
+
+            <img src="./image/move_it.png" class="card-img-top project-image" alt="Move It website">
+
+            <div class="card-body">
+              <h5 class="card-title">Move It</h5>
+
+              <p class="card-text">
+                A professional moving services website
+                with a modern and responsive design.
+              </p>
+
+              <a href="#" class="btn btn-outline-primary">
+                View Project ↗
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- TinDog -->
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+          <div class="card project-card h-100">
+
+            <img src="./image/tindog.png" class="card-img-top project-image" alt="TinDog website">
+
+            <div class="card-body">
+              <h5 class="card-title">TinDog</h5>
+
+              <p class="card-text">
+                A dog matching and discovery website
+                built with HTML, CSS and Bootstrap.
+              </p>
+
+              <a href="#" class="btn btn-outline-primary">
+                View Project ↗
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- SmartTerm -->
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+          <div class="card project-card h-100">
+
+            <img src="./image/smart_term.png" class="card-img-top project-image" alt="SmartTerm website">
+
+            <div class="card-body">
+              <h5 class="card-title">SmartTerm</h5>
+
+              <p class="card-text">
+                A student management system for
+                academic institutions, built with Bootstrap.
+              </p>
+
+              <a href="#" class="btn btn-outline-primary">
+                View Project ↗
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section-->
+  <section>
+    <section id="about" class="about section">
+
+      <!-- Section Title -->
+      <div class="container">
+        <h2 class="mt-3">About</h2>
+        <p class="secondary_text">I am a dedicated and curious individual who enjoys turning ideas into practical solutions through technology.
+          I believe that great software starts with creativity, patience, and a willingness to learn. Beyond coding, I
+          enjoy exploring emerging technologies, challenging myself with new projects, and discovering better ways to
+          solve problems. I am constantly working to expand my knowledge, develop my abilities, and grow into a
+          professional software developer who makes a positive impact through innovation.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4 justify-content-center">
+          <div class="col-lg-4">
+            <img src="./image/profile.png" class="img-fluid" alt="">
+          </div>
+          <div class="col-lg-8 content">
+            <h2>ASPIRING SOFTWARE DEVELOPER &amp; COMPUTER SCIENCE STUDENT.</h2>
+            <p>
+              I am a passionate Computer Science student interested in software development, web technologies, and
+              creating innovative solutions to real-world problems. I enjoy learning, coding, and building useful
+              digital experiences.
+            </p>
+            <div class="row">
+              <div class="col-lg-6">
+                <ul>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <span>10 Febrary 2007</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Website:</strong>
+                    <span>ernest383.github.io/My-Resume</span>
+                  </li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+234 704 7030 604</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Yenagoa, Bayelsa Nigeria</ span>
+                  </li>
+                </ul>
+              </div>
+              <div class="col-lg-6">
+                <ul>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <span>19</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>B.Sc. Computer Science (In
+                      Progress)</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>ernestufuoma383@gmail.com</span>
+                  </li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Freelance:</strong> <span>Open to opportunities</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <p class="py-3">
+              I believe in continuous learning, creativity, and practical experience. Every project I build is an
+              opportunity to learn something new, improve my skills, and grow as a developer. My goal is to contribute
+              to the technology industry by developing useful, reliable, and impactful software solutions.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact section">
+    <!-- Section Title -->
+    <div class="container mt-3">
+      <h2>Contact</h2>
+      <p class="secondary_text">
+        Necessitatibus eius consequatur ex aliquid fuga eum quidem sint
+        consectetur velit
+      </p>
+    </div>
+    <!-- End Section Title -->
+
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-5">
+          <div class="info-wrap">
+            <div class="info-item d-flex">
+              <i class="bi bi-geo-alt flex-shrink-0"></i>
+              <div>
+                <h3>Address</h3>
+                <p>28 Gwe-Gwe, Yenegoa, Nigeria</p>
+              </div>
+            </div>
+            <!-- End Info Item -->
+
+            <div class="info-item d-flex">
+              <i class="bi bi-telephone flex-shrink-0"></i>
+              <div>
+                <h3>Call Us</h3>
+                <p>+234 704 7030 604</p>
+              </div>
+            </div>
+            <!-- End Info Item -->
+
+            <div class="info-item d-flex">
+              <i class="bi bi-envelope flex-shrink-0"></i>
+              <div>
+                <h3>Email Us</h3>
+                <p>ernestufuoma383@gmail.com/p>
+              </div>
+            </div>
+            <!-- End Info Item -->
+
+            <iframe src="https://www.google.com/maps/search/?api=1&query=Gwegwe+Street,+Yenagoa,+Bayelsa+State,+Nigeria
+              " frameborder="0" style="border: 0; width: 100%; height: 270px" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <form">
+            <div class="row gy-4">
+              <div class="col-md-6">
+                <label for="name-field" class="pb-2">Your Name</label>
+                <input type="text" name="name" id="name-field" class="form-control" required="">
+              </div>
+
+              <div class="col-md-6">
+                <label for="email-field" class="pb-2">Your Email</label>
+                <input type="email" class="form-control" name="email" id="email-field" required="">
+              </div>
+
+              <div class="col-md-12">
+                <label for="subject-field" class="pb-2">Subject</label>
+                <input type="text" class="form-control" name="subject" id="subject-field" required="">
+              </div>
+
+              <div class="col-md-12">
+                <label for="message-field" class="pb-2">Message</label>
+                <textarea class="form-control" name="message" rows="10" id="message-field" required=""></textarea>
+              </div>
+
+              <div class="col-md-12 text-center">
+                <button type="submit" class="btn btn-primary mt-3">Send Message</button>
+              </div>
+            </div>
+          </form>
+        </div>
+        <!-- End Contact Form -->
+      </div>
+    </div>
+  </section>
+</body>
+
+</html>
