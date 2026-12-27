@@ -1,68 +1,186 @@
 
-body {
-    margin: 0;
-    padding: 0;
-    padding-top: 70px;
-    color: #111827;
-    background-color: #DCDCDC;
+/* =========================================
+   1. GLOBAL STYLES
+========================================= */
+
+* {
+    box-sizing: border-box;
 }
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 85px;
 }
-/* HERO SECTION */
+
+body {
+    margin: 0;
+    padding: 0;
+    padding-top: 70px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1e293b;
+    background-color: #f8fafc;
+    line-height: 1.7;
+}
+
+section {
+    scroll-margin-top: 70px;
+}
+
+h1, h2, h3, h4, h5 {
+    color: #111827;
+}
+
+a {
+    transition: all 0.3s ease;
+}
+
+.secondary_text {
+    color: #64748b;
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   2. NAVIGATION BAR
+========================================= */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height: 70px;
+    padding: 10px 5%;
+    background-color: rgba(255, 255, 255, 0.97) !important;
+    box-shadow: 0 2px 15px rgba(15, 23, 42, 0.07);
+    z-index: 1000;
+}
+
+.navbar-brand img {
+    width: 38px;
+    height: 38px;
+    object-fit: cover;
+    border: 2px solid #287a9b;
+}
+
+.navbar-nav {
+    align-items: center;
+}
+
+.navbar .nav-link {
+    color: #334155 !important;
+    font-size: 15px;
+    font-weight: 600;
+    margin-left: 20px;
+    padding: 10px 5px !important;
+    position: relative;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: #287a9b !important;
+}
+
+.navbar .nav-link::after {
+    content: "";
+    position: absolute;
+    bottom: 3px;
+    left: 5px;
+    width: 0;
+    height: 2px;
+    background-color: #287a9b;
+    transition: width 0.3s ease;
+}
+
+.navbar .nav-link:hover::after,
+.navbar .nav-link.active::after {
+    width: calc(100% - 10px);
+}
+
+.navbar-toggler {
+    border: none;
+    outline: none !important;
+}
+
+
+/* =========================================
+   3. HERO SECTION
+========================================= */
 
 .hero_background {
     background: linear-gradient(
         120deg,
-        #F5F3EF,
-        #E8EFF2,
-        #D5E7ED
+        #f5f3ef,
+        #e8eff2,
+        #d5e7ed
     );
-    padding: 70px 0;
+
+    padding: 85px 0;
+    min-height: 570px;
+    display: flex;
+    align-items: center;
 }
 
 .hero-container {
-    max-width: 1100px;
-}
-
-.profile_image {
-    width: 280px;
-    height: 280px;
-    object-fit: cover;
-    border-radius: 20px;
+    max-width: 1150px;
 }
 
 .hero-content {
     padding: 25px;
 }
 
+.hero-content > p:first-child {
+    color: #287a9b;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
 .name {
     font-family: "Bodoni Moda", serif;
     font-weight: 700;
-    font-size: clamp(2rem, 4vw, 4rem);
-    line-height: 1.15;
+    font-size: clamp(2.3rem, 5vw, 4rem);
+    line-height: 1.2;
     color: #111827;
+    margin-bottom: 20px;
 }
 
-.secondary_text {
-    color: #64748B;
-    font-size: 1.1rem;
-    font-weight: 500;
-    margin-top: 20px;
-    margin-bottom: 25px;
+.hero-content .secondary_text {
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #287a9b;
+}
+
+.hero-content > p:not(.secondary_text) {
+    color: #64748b;
+    font-size: 17px;
+    max-width: 500px;
+    margin-bottom: 28px;
+}
+
+.profile_image {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 22px;
+    border: 7px solid rgba(255, 255, 255, 0.75);
+    box-shadow: 0 15px 40px rgba(15, 23, 42, 0.15);
 }
 
 .hero-buttons {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 12px;
+    gap: 14px;
 }
 
 .custom-btn {
-    padding: 12px 22px;
+    padding: 12px 24px;
     border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
 }
 
 .custom-btn img {
@@ -70,232 +188,634 @@ html {
     margin-left: 5px;
 }
 
-/* PROJECT SECTION */
-
-.projects-section {
-    padding: 70px 0;
+.btn-primary {
+    background-color: #287a9b;
+    border-color: #287a9b;
 }
 
-.section-title {
-    font-family: "Bodoni Moda", serif;
-    font-weight: bold;
-    margin-bottom: 35px;
+.btn-primary:hover {
+    background-color: #1b607d;
+    border-color: #1b607d;
+    transform: translateY(-2px);
 }
 
-.project-card {
-    background-color: #FFFFFF;
-    border: 1px solid #E2E8F0;
-    border-radius: 12px;
-    overflow: hidden;
-    transition: transform 0.3s ease;
+.btn-outline-primary {
+    color: #287a9b;
+    border-color: #287a9b;
 }
 
-.project-card:hover {
-    transform: translateY(-5px);
-}
-
-.project-image {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
-}
-
-.project-card .card-body {
-    padding: 22px;
-}
-
-.project-card .card-text {
-    color: #64748B;
-}
-
-.icon-square {
-    width: 3rem;
-    height: 3rem;
-    border: 1px solid #0B1120;
-    border-radius: 0.75rem;
-    padding: 6px;
-}
-
-/* MOBILE RESPONSIVENESS */
-
-@media (max-width: 767px) {
-
-    .hero_background {
-        padding: 40px 0;
-    }
-
-    .profile_image {
-        width: 160px;
-        height: 160px;
-        margin-bottom: 25px;
-    }
-
-    .hero-content {
-        text-align: center;
-        padding: 10px 15px;
-    }
-
-    .name {
-        font-size: clamp(2rem, 8vw, 2.7rem);
-    }
-
-    .secondary_text {
-        font-size: 0.95rem;
-        line-height: 1.6;
-    }
-
-    .hero-buttons {
-        justify-content: center;
-    }
-
-    .projects-section {
-        padding: 40px 0;
-    }
-
-    .section-title {
-        text-align: center;
-    }
+.btn-outline-primary:hover {
+    background-color: #287a9b;
+    border-color: #287a9b;
+    color: #ffffff;
+    transform: translateY(-2px);
 }
 
 
-/* RESUME SECTION */
+/* =========================================
+   4. RESUME SECTION
+========================================= */
 
 .resume-section {
-    padding: 80px 0;
-    background-color: #E8EFF2;
+    padding: 85px 0;
+    background-color: #e8eff2;
 }
 
 .resume-heading {
-    margin-bottom: 45px;
-}
-
-.resume-subtitle {
-    color: #287A9B;
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 3px;
+    margin-bottom: 50px;
 }
 
 .resume-heading h2 {
     font-family: "Bodoni Moda", serif;
-    font-size: 2.5rem;
-    font-weight: bold;
+    font-size: 2.7rem;
+    font-weight: 700;
     color: #111827;
+    margin-bottom: 15px;
 }
 
 .resume-heading p {
-    color: #64748B;
+    color: #64748b;
 }
 
-/* RESUME CARDS */
-
 .resume-card {
-    background-color: #FFFFFF;
-    padding: 30px;
-    border-radius: 12px;
-    border: 1px solid #E2E8F0;
-    transition: transform 0.3s ease;
+    background-color: #ffffff;
+    padding: 32px;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    height: 100%;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.03);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
 }
 
 .resume-card:hover {
-    transform: translateY(-5px);
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.09);
 }
 
 .resume-icon {
-    font-size: 35px;
-    color: #287A9B;
-    margin-bottom: 15px;
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e8eff2;
+    color: #287a9b;
+    border-radius: 12px;
+    font-size: 30px;
+    margin-bottom: 22px;
 }
 
 .resume-card h4 {
     color: #111827;
+    font-size: 21px;
     font-weight: 700;
-    margin-bottom: 20px;
+    margin-bottom: 18px;
 }
 
 .resume-card h5 {
     font-size: 17px;
-    font-weight: 600;
-    color: #287A9B;
+    font-weight: 700;
+    color: #287a9b;
+    margin-bottom: 12px;
 }
 
 .resume-card p,
 .resume-card li {
-    color: #64748B;
+    color: #64748b;
     font-size: 15px;
-    line-height: 1.7;
+    line-height: 1.8;
 }
 
 .resume-card ul {
     padding-left: 20px;
 }
 
+.resume-card li {
+    margin-bottom: 5px;
+}
+
 .resume-muted {
-    color: #64748B;
+    color: #64748b;
 }
 
 .resume-status {
     display: inline-block;
-    background-color: #E8EFF2;
-    color: #287A9B;
-    padding: 6px 12px;
-    border-radius: 20px;
+    background-color: #e8eff2;
+    color: #287a9b;
+    padding: 7px 14px;
+    border-radius: 30px;
     font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   5. PROJECTS SECTION
+========================================= */
+
+.projects-section {
+    padding: 85px 0;
+    background-color: #f8fafc;
+}
+
+.section-title {
+    font-family: "Bodoni Moda", serif;
+    font-size: 2.7rem;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 15px;
+}
+
+.projects-section .secondary_text {
+    margin-bottom: 45px;
+}
+
+.project-card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.04);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(15, 23, 42, 0.12);
+}
+
+.project-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    background-color: #e8eff2;
+}
+
+.project-card .card-body {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.project-card .card-title {
+    font-size: 21px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 12px;
+}
+
+.project-card .card-text {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.project-card .text-muted {
+    font-size: 13px;
+    color: #287a9b !important;
+    font-weight: 600;
+    margin-top: auto;
+    margin-bottom: 18px;
+}
+
+.project-card .btn {
+    border-radius: 7px;
     font-weight: 600;
 }
 
-/* MOBILE */
 
-@media (max-width: 767px) {
+/* =========================================
+   6. ABOUT SECTION
+========================================= */
 
-    .resume-section {
-        padding: 50px 0;
-    }
-
-    .resume-heading h2 {
-        font-size: 2rem;
-    }
-
-    .resume-card {
-        padding: 22px;
-    }
-
+.about {
+    padding: 85px 0;
+    background-color: #e8eff2;
 }
 
-.navbar {
-    position: fixed;
-    top: 0;
-    left: 0;
+.about h2 {
+    font-family: "Bodoni Moda", serif;
+    font-weight: 700;
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.about .secondary_text {
+    margin-bottom: 40px;
+}
+
+.about img {
     width: 100%;
-    transition: all 0.3s;
-    overflow-y: auto;
-    z-index: 1000;
+    max-width: 360px;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
 }
 
-.nav-link {
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
-    margin-left: auto;
-    gap: 30px;
+.about .content {
+    padding: 15px 25px;
+}
+
+.about .content h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 23px;
+    color: #287a9b;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.about .content p {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.about .content ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
 }
 
 .about .content ul li {
-    margin-bottom: 20px;
     display: flex;
-    align-items: center;
+    align-items: flex-start;
+    margin-bottom: 18px;
+    font-size: 14px;
+    color: #64748b;
+    overflow-wrap: anywhere;
+}
+
+.about .content ul li i {
+    color: #287a9b;
+    font-size: 17px;
+    margin-right: 8px;
+}
+
+.about .content ul li strong {
+    color: #111827;
+    margin-right: 6px;
+    flex-shrink: 0;
+}
+
+.about .content ul li span {
+    overflow-wrap: anywhere;
 }
 
 
+/* =========================================
+   7. CONTACT SECTION
+========================================= */
+
+.contact {
+    padding: 85px 0;
+    background-color: #f8fafc;
+}
+
+.contact h2 {
+    font-family: "Bodoni Moda", serif;
+    font-size: 2.7rem;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 15px;
+}
+
+.contact .secondary_text {
+    margin-bottom: 40px;
+}
+
+.contact .info-wrap {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.04);
+    height: 100%;
+}
+
+.contact .info-item {
+    margin-bottom: 30px;
+    align-items: center;
+}
+
+.contact .info-item:last-child {
+    margin-bottom: 0;
+}
+
 .contact .info-item i {
     font-size: 20px;
-    color: #149ddd;
-    background: color-mix(in srgb, #149ddd, transparent 92%);
-    width: 44px;
-    height: 44px;
+    color: #287a9b;
+    background-color: #e8eff2;
+    width: 48px;
+    height: 48px;
     display: flex;
     justify-content: center;
     align-items: center;
-    border-radius: 50px;
+    border-radius: 50%;
     margin-right: 15px;
+    flex-shrink: 0;
+}
+
+.contact .info-item h3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 5px;
+}
+
+.contact .info-item p {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 0;
+    overflow-wrap: anywhere;
+}
+
+.contact .info-item a {
+    color: #64748b;
+    text-decoration: none;
+}
+
+.contact .info-item a:hover {
+    color: #287a9b;
+}
+
+
+/* CONTACT FORM */
+
+.contact form {
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.04);
+}
+
+.contact form label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.contact form .form-control {
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    padding: 12px 14px;
+    font-size: 14px;
+    color: #334155;
+    background-color: #ffffff;
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.contact form .form-control:focus {
+    border-color: #287a9b;
+    box-shadow: 0 0 0 3px rgba(40, 122, 155, 0.12);
+    outline: none;
+}
+
+.contact form textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+.contact form button {
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   8. FOOTER
+========================================= */
+
+footer {
+    background-color: #111827;
+    color: #cbd5e1;
+    padding: 30px 0 !important;
+}
+
+footer p {
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #cbd5e1;
+}
+
+footer strong {
+    color: #ffffff;
+}
+
+footer .social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+footer .social-links a {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #263548;
+    color: #ffffff;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+footer .social-links a:hover {
+    background-color: #287a9b;
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   9. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 991px) {
+
+    .navbar {
+        padding: 10px 20px;
+    }
+
+    .navbar-nav {
+        align-items: flex-start;
+        padding: 15px 0;
+    }
+
+    .navbar .nav-link {
+        margin-left: 0;
+        padding: 10px 0 !important;
+    }
+
+    .navbar .nav-link::after {
+        left: 0;
+    }
+
+    .hero_background {
+        padding: 65px 0;
+    }
+
+    .profile_image {
+        width: 250px;
+        height: 250px;
+    }
+
+    .about img {
+        height: 350px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    body {
+        padding-top: 65px;
+    }
+
+    .hero_background {
+        padding: 45px 0;
+        text-align: center;
+    }
+
+    .hero-content {
+        padding: 15px;
+    }
+
+    .name {
+        font-size: clamp(2rem, 8vw, 2.8rem);
+    }
+
+    .hero-content > p:not(.secondary_text) {
+        font-size: 15px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .profile_image {
+        width: 175px;
+        height: 175px;
+        margin-bottom: 25px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .custom-btn {
+        padding: 11px 17px;
+        font-size: 14px;
+    }
+
+    .resume-section,
+    .projects-section,
+    .about,
+    .contact {
+        padding: 55px 0;
+    }
+
+    .resume-heading h2,
+    .section-title,
+    .about h2,
+    .contact h2 {
+        font-size: 2.1rem;
+    }
+
+    .resume-card {
+        padding: 23px;
+    }
+
+    .project-image {
+        height: 210px;
+    }
+
+    .about img {
+        display: block;
+        width: 100%;
+        max-width: 280px;
+        height: 300px;
+        margin: 0 auto 20px;
+    }
+
+    .about .content {
+        padding: 10px 15px;
+    }
+
+    .about .content h2 {
+        font-size: 20px;
+    }
+
+    .contact form {
+        padding: 22px;
+    }
+
+    .contact .info-wrap {
+        padding: 23px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .name {
+        font-size: 2rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .resume-heading h2,
+    .section-title,
+    .about h2,
+    .contact h2 {
+        font-size: 1.9rem;
+    }
+
+    .project-card .card-body {
+        padding: 20px;
+    }
+
+    .contact form {
+        padding: 18px;
+    }
+
+}
+
+
+/* =========================================
+   10. ACCESSIBILITY
+========================================= */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid rgba(40, 122, 155, 0.5);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+
 }
